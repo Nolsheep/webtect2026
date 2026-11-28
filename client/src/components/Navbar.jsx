@@ -7,7 +7,7 @@ export default function Navbar() {
     <header className="navbar">
       <NavLink to="/" className="brand">
         <span className="brand-planet" aria-hidden="true" />
-        <span className="brand-name">เซ่นเซวิก</span>
+        <span className="brand-name">เซ่นเซวิก7</span>
       </NavLink>
       <nav>
         <NavLink to="/" end>{t('navHome')}</NavLink>
